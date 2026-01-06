@@ -1,0 +1,9 @@
+
+{
+  "name": "DermLens AI",
+  "description": "An intelligent skin health assistant that analyzes photos and asks clarifying questions to help identify potential skin conditions and provides guidance on next steps.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
